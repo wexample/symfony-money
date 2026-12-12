@@ -67,12 +67,12 @@ zh:
     currencySymbol:
       label: 符号
     decimals:
-      label: 小数位数
+      label: 小数位
   action:
     submit: 保存
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 此货币代码已被使用。
+      message: 该货币代码已被使用。
   success:
     message: 货币已保存
 
@@ -81,7 +81,7 @@ ar:
     currencyCode:
       label: رمز
     name:
-      label: اسم
+      label: الاسم
     type:
       label: نوع
       choice:
@@ -90,16 +90,16 @@ ar:
         fiat:
           label: فيات
     currencySymbol:
-      label: 'رمز العملة'
+      label: الرمز
     decimals:
       label: 'الأرقام العشرية'
   action:
-    submit: حفظ
+    submit: تسجيل
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
       message: 'هذا الرمز للعملة مستخدم بالفعل.'
   success:
-    message: 'تم حفظ العملة'
+    message: 'تم تسجيل العملة'
 
 hi:
   field:
@@ -115,7 +115,7 @@ hi:
         fiat:
           label: फिएट
     currencySymbol:
-      label: प्रतीक
+      label: चिन्ह
     decimals:
       label: दशमलव
   action:
@@ -140,9 +140,9 @@ he:
         fiat:
           label: פיאט
     currencySymbol:
-      label: סימול
+      label: סימן
     decimals:
-      label: עשרוניים
+      label: ' decimals'
   action:
     submit: שמור
   error:
@@ -172,7 +172,7 @@ fa:
     submit: ذخیره
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'این کد ارزی قبلاً استفاده شده است.'
+      message: 'این کد ارز قبلاً استفاده شده است.'
   success:
     message: 'ارز ذخیره شد'
 
@@ -190,14 +190,14 @@ ur:
         fiat:
           label: فیات
     currencySymbol:
-      label: نشان
+      label: علامت
     decimals:
       label: اعشاریہ
   action:
     submit: 'محفوظ کریں'
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'یہ کرنسی کا کوڈ پہلے ہی استعمال ہو چکا ہے۔'
+      message: 'یہ کرنسی کوڈ پہلے ہی استعمال ہو چکا ہے۔'
   success:
     message: 'کرنسی محفوظ کر دی گئی'
 
@@ -206,7 +206,7 @@ ja:
     currencyCode:
       label: コード
     name:
-      label: 名称
+      label: 名前
     type:
       label: タイプ
       choice:
@@ -217,7 +217,7 @@ ja:
     currencySymbol:
       label: 記号
     decimals:
-      label: 小数点以下
+      label: 小数点以下の桁数
   action:
     submit: 保存
   error:
@@ -272,7 +272,7 @@ bn:
     submit: 'সংরক্ষণ করুন'
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'এই মুদ্রার কোড ইতিমধ্যেই ব্যবহৃত হয়েছে।'
+      message: 'এই মুদ্রার কোড ইতিমধ্যে ব্যবহৃত হয়েছে।'
   success:
     message: 'মুদ্রা সংরক্ষিত হয়েছে'
 
@@ -297,9 +297,9 @@ th:
     submit: บันทึก
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: รหัสสกุลเงินนี้ถูกใช้งานแล้ว
+      message: รหัสสกุลเงินนี้ถูกใช้งานแล้ว.
   success:
-    message: บันทึกสกุลเงินเรียบร้อย
+    message: บันทึกสกุลเงินเรียบร้อยแล้ว
 
 de:
   field:
@@ -322,7 +322,7 @@ de:
     submit: Speichern
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'Dieser Währungscode wird bereits verwendet.'
+      message: 'Dieser Währungs-Code wird bereits verwendet.'
   success:
     message: 'Währung gespeichert'
 
@@ -392,7 +392,7 @@ pl:
     currencySymbol:
       label: Symbol
     decimals:
-      label: 'Miejsca dziesiętne'
+      label: 'Liczba miejsc po przecinku'
   action:
     submit: Zapisz
   error:
@@ -422,9 +422,9 @@ es:
     submit: Guardar
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'Este código de moneda ya está en uso.'
+      message: 'Este código de divisa ya está en uso.'
   success:
-    message: 'Moneda guardada'
+    message: 'Divisa guardada'
 
 it:
   field:
@@ -481,7 +481,7 @@ tr:
     currencyCode:
       label: Kod
     name:
-      label: Ad
+      label: İsim
     type:
       label: Tür
       choice:
@@ -497,9 +497,9 @@ tr:
     submit: Kaydet
   error:
     ERR_CURRENCY_CODE_ALREADY_USED:
-      message: 'Bu para birimi kodu zaten kullanılıyor.'
+      message: 'Bu döviz kodu zaten kullanılıyor.'
   success:
-    message: 'Para birimi kaydedildi'
+    message: 'Döviz kaydedildi'
 
 vi:
   field:
@@ -515,7 +515,7 @@ vi:
         fiat:
           label: 'Tiền pháp định'
     currencySymbol:
-      label: 'Ký hiệu'
+      label: 'Biểu tượng'
     decimals:
       label: 'Số thập phân'
   action:
@@ -549,7 +549,7 @@ id:
     ERR_CURRENCY_CODE_ALREADY_USED:
       message: 'Kode mata uang ini sudah digunakan.'
   success:
-    message: 'Mata uang disimpan'
+    message: 'Mata uang telah disimpan'
 
 nl:
   field:
