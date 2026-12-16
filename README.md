@@ -1,6 +1,6 @@
 # symfony_money
 
-Version: 9.0.12
+Version: 9.0.13
 
 Symfony helpers to manage money, currencies and priced entities
 
